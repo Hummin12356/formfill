@@ -1,0 +1,37 @@
+name: demo
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 装中文宋体（生成表格与填写用）
+        run: sudo apt-get update && sudo apt-get install -y fonts-arphic-uming
+
+      - name: 装依赖
+        run: pip install -r requirements.txt
+
+      - name: 取手写体（OFL，不入库）
+        run: python tools/get_font.py
+
+      - name: 识别自查
+        run: python formfill.py detect templates/student.pdf || true
+
+      - name: 生成五份表并填一遍
+        run: python formfill.py demo
+
+      - name: 核对产物
+        run: |
+          n=$(ls filled/*_已填.pdf | wc -l)
+          echo "生成 $n 份"
+          ls -l filled/
+          test "$n" -eq 5
