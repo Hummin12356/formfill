@@ -1,0 +1,23 @@
+formfill — 纸质表单定位与填写工具
+
+Copyright (C) 2026 Hummin12356
+
+本程序是自由软件：你可以依据自由软件基金会发布的 GNU Affero 通用公共许可证
+第 3 版（GNU Affero General Public License, version 3）的条款重新发布和/或修改它，
+可以选择该版本或任何更新的版本。
+
+本程序分发时希望它有用，但不提供任何担保，甚至不提供可商售性或适用于特定用途的
+默示担保。详见 GNU Affero 通用公共许可证。
+
+许可证全文（34 KB，未随仓库分发，请以官方发布为准）：
+https://www.gnu.org/licenses/agpl-3.0.txt
+中文参考译文：https://www.gnu.org/licenses/agpl-3.0.zh-cn.html
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+要点：
+- 通过分发本程序（含修改版）获利或提供给他人使用时，必须一并提供完整源代码；
+- 若把本程序作为网络服务提供给别人使用，也必须向使用者提供源代码；
+- 保留版权声明与本许可证声明；不提供担保。
+
+仅处理本人或已获授权的文件。合成他人签名、指纹等属于伪造文书，不在授权范围内。

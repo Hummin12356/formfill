@@ -1,0 +1,9 @@
+本目录的手写体为「马善政毛笔楷」（Ma Shan Zheng），作者 Ma Shan Zheng，
+按 SIL Open Font License 1.1 发布，可自由使用、修改、再分发，包括商用，
+但不得单独售卖字体文件本身，修改后的衍生字体不得沿用原保留字体名。
+
+字体文件不随仓库分发，运行 `python tools/get_font.py` 从 Google Fonts 仓库下载：
+https://github.com/google/fonts/tree/main/ofl/mashanzheng
+
+许可证全文：https://openfontlicense.org/open-font-license-official-text/
+SPDX-License-Identifier: OFL-1.1
