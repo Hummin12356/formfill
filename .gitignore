@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+filled/
+.venv/
+.DS_Store
+templates/*.pdf
+samples/
+docs/gallery/assets/
+fonts/*.ttf
